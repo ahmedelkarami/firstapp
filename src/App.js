@@ -1,23 +1,25 @@
-import logo from './logo.svg';
+// Importing necessary libraries and components
+// GLOBAL VARAIBLES
+// globalthis definition
+// END OF GLOBAL VARIABLES
 import './App.css';
+import GlobalApp from './GlobalApp';
 
+import Footer from './Footer';
+
+// App is the top-level component that renders the main GlobalApp container.
 function App() {
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* Header section */}
+      <GlobalApp />
+      {/* Main content area */}
+      
+      
+
+      {/* Footer section */}  
+      {/* <Footer /> */}
     </div>
   );
 }
